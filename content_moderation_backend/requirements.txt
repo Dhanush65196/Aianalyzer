@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+pydantic
+pydantic-settings
+google-generativeai
+passlib[bcrypt]
+pyjwt
+python-multipart
